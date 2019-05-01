@@ -45,6 +45,9 @@ unzip fastqc_v0.11.8.zip
 cd FastQC/
 chmod 755 fastqc
 ```
+
+To run FastQC from any location, it may be necessary to create a link between the wrapper script in the FastQC's application package contents and the `~/bin/` directory that is added to the `$PATH` variable
+
 ### SAMtools
 Download, unpack, and configure 
 ```
