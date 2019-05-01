@@ -51,7 +51,11 @@ To run FastQC from any location, it may be necessary to create a link between th
 ```
 sudo ln -s /path/to/fastqc/wrapper ~/bin/
 ```
+### MultiQC
 
+```
+pip3 install multiqc
+```
 ### SAMtools
 Download, unpack, and configure 
 ```
