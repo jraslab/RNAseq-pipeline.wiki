@@ -143,6 +143,7 @@ install.packages("ggpubr")
 ```
 
 #### corrplot
+This package allows for visualization of correlation tests between samples or variables
 
 ```
 install.packages("corrplot")
