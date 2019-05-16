@@ -1,8 +1,10 @@
 # Alignment to a Known Reference Genome
 
-This RNAseq pipeline starts with alignment of the obtained RNA reads to a reference genome with `HISAT2`. **Initial Quality Control measures should have been taken to filter out low-quality sample sets.**
+**_Initial Quality Control measures should have been taken to filter out low-quality sample sets._**
 
-We will also convert the SAM output files to BAM files using SAMtools
+This RNAseq pipeline starts with the alignment of the obtained RNA reads to a reference genome with **HISAT2**.
+
+We will also convert the SAM output files to BAM files using **SAMtools**.
 
 ## Software Used:
 1. HISAT2
