@@ -18,4 +18,4 @@ hisat2-build [options] reference/genome/file.fa ht2_base
 
 Here, ht2_base is the base name for the .ht2 output files. For example, if ht2_base = chr19, the index files would be named chr19.1.ht2, chr19.2.ht2, ...
 
-Reference genome files can be obtained in many ways. A popular option is to download the reference genome for your organism of choice from the [Ensembl](ensembl.org) website.
+Reference genome files can be obtained in many ways. A popular option is to download the reference genome for your organism of choice from the [Ensembl](www.ensembl.org) website.
