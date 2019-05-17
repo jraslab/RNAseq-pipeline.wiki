@@ -1,4 +1,4 @@
-# STEP 2: Assembly of Alignments into Full-Length Transcripts
+# Assembly of Alignments into Full-Length Transcripts
 
 **SAM alignment output from HISAT2 should have already been sorted and converted to BAM with SAMtools.**
 
