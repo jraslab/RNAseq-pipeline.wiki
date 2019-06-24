@@ -30,12 +30,15 @@ Hit the "esc" key to quit "__INSERT__" mode. Type `:wq` to write to `~/.profile`
 
 ## Download and Install Software
 The following instructions will install the software listed above and copy the necessary executables to the Executables folder
-__Note:__ commands belown may not install the latest software. The links provided above can be used to verify and download the latest versions
+__Note:__ commands below may not install the latest software. The links provided above can be used to verify and download the latest versions
 
 ### Demultiplexer
 Download from GitHub linked above
 
 ### FastQC
+
+**_Note: FastQC requires a Java Runtime Environment (JRE) to run. On OSX, a Java Development Kit (JDK) is also required._**
+
 ```
 cd ~/rnaseq/
 
@@ -45,16 +48,23 @@ unzip fastqc_v0.11.8.zip
 cd FastQC/
 chmod 755 fastqc
 ```
-
-To run FastQC from any location, it may be necessary to create a link between the wrapper script in the FastQC's application package contents (wherever the application was downloaded) and the `~/bin/` directory that is added to the `$PATH` variable
-
+To run FastQC from anywhere, make a link to the original wrapper script:
 ```
-sudo ln -s /path/to/fastqc/wrapper ~/bin/
+sudo ln -s /path/to/FastQC/fastqc $HOME/bin/fastqc
 ```
+The path to the wrapper script should be `/rnaseq/FastQC/fastqc` , if placed in the directory as shown above.
+
 ### MultiQC
 
+It is easiest to install MultiQC with pip:
+
 ```
-pip3 install multiqc
+pip install multiqc
+```
+
+To update:
+```
+pip --update multiqc
 ```
 ### SAMtools
 Download, unpack, and configure 
@@ -151,8 +161,6 @@ install.packages("ggpubr")
 ```
 
 #### corrplot
-This package allows for visualization of correlation tests between samples or variables
-
 ```
 install.packages("corrplot")
 ```
