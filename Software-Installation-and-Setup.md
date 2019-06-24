@@ -30,6 +30,7 @@ Hit the "esc" key to quit "__INSERT__" mode. Type `:wq` to write to `~/.profile`
 
 ## Download and Install Software
 The following instructions will install the software listed above and copy the necessary executables to the Executables folder
+
 __Note:__ commands below may not install the latest software. The links provided above can be used to verify and download the latest versions
 
 ### Demultiplexer
