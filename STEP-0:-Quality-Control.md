@@ -24,7 +24,7 @@ fastqc -o /path/to/output/directory file1.fastq file2.fastq file3.fastq ...
 **Options that are particularly useful**
 
 * `-o/--outdir </path/to/output/directory>` : Specifies the directory to write HTML output files to
-* `-f/--format` : Specifies the file type. Valid formats are bam, sam,bam_mapped,sam_mapped and fastq. There is normally file format detection, but you can specify to be safe.
+* `-f/--format` : Specifies the file type. Valid formats are bam, sam, bam_mapped, sam_mapped and fastq. There is normally file format detection, but you can specify to be safe.
 
 Running `fastqc --help` will give a full list of available options
 
