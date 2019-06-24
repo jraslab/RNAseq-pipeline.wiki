@@ -1,4 +1,4 @@
-# STEP 0: Quality Control
+# Pre-Alignment Quality Control
 
 **This step should be completed prior to alignment steps**
 
