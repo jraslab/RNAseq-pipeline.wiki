@@ -142,7 +142,7 @@ dif_transcripts = arrange(dif_transcripts, desc(pval))
 
 ### Write the Data to an External Output File
 
-*The file will be written to the directory that the R session was started in*
+***The file will be written to the directory that the R session was started in***
 
 ```
 write.csv(dif_genes, "dif_genes.csv")
