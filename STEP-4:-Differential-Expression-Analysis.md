@@ -16,7 +16,7 @@ This step takes the formatted abundance data from StringTie and analyzes it usin
 
 ### Any additional information and option descriptions can be found in the [Ballgown](https://www.bioconductor.org/packages/devel/bioc/manuals/ballgown/man/ballgown.pdf) and [R](https://www.r-project.org) documentations.
 
-**NOTE:** We will use [Example01](https://github.com/jraslab/RNAseq-pipeline#output-directory-information) from *STEP 2 & 3 >> Output Directory Information* above throughout as a base for examples.
+**NOTE:** We will use [Example01](https://github.com/jraslab/RNAseq-pipeline/wiki/STEP-2-&-3:-Transcript-Assembly-and-Abundance-Estimation#output-directory-information) from *STEP 2 & 3 >> Output Directory Information* above throughout as a base for examples.
 
 ***
 
