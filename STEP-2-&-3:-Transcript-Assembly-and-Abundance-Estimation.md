@@ -55,7 +55,6 @@ ballgownObject02/
 		...
 	sample3/
 		...
-
 ```
 ***
 
@@ -74,7 +73,7 @@ Because StringTie has the ability to discover and assembly novel transcripts not
 
 This workflow is a simplified, quicker version in which there is no interest in novel isoforms. This workflow **does not** individually assembly each sample's transcript and then merge them. This workflow estimates and analyzes expression based on only the transcripts that are found in the reference genome annotation.
 
-1. Run StringTie with the `-e`, `-B/-b` and `-G` option for each sample BAM file. The `-G` option will take the Reference Genome Annotation `.gtf` file, **NOT** the merged transcript file. ( You would not have generated this anyway with this workflow ).
+1. Run StringTie with the `-e`, `-B/-b` and `-G` option for each sample BAM file. The `-G` option will take the Reference Genome Annotation `.gtf` file, **NOT** the merged transcript file. (You would not have generated this anyway with this workflow).
 2. The output can now be read in by Ballgown for generating plots, differential expression analysis, etc.
 
 ***
