@@ -36,8 +36,12 @@ This repository follows the protocol outlined in [Nature Journal](https://www.na
 		- devtools
 		- [Ballgown](https://github.com/alyssafrazee/ballgown)
 			- Accomplishes step 4
+			- Link to [documentation](https://www.bioconductor.org/packages/devel/bioc/manuals/ballgown/man/ballgown.pdf)
 		- [RSkittleBrewer](https://github.com/alyssafrazee/RSkittleBrewer)
 		- genefilter
 		- dplyr
 		- ggpubr
+                - corrplot
+
+
 		
