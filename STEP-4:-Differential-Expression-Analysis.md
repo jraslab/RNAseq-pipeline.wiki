@@ -112,7 +112,7 @@ bg_object_filt = exprfilter(bg_object, cutoff=0)
 
 ***
 
-### Identify *genes* that are significantly differentially expressed
+### Identify *Genes* that are Significantly Differentially Expressed
 
 Run the following command to find genes that are differentially expressed between certain variables.
 
@@ -129,18 +129,18 @@ Here, `covariate` is the variable that is different between the samples. Genes w
 ```
 dif_transcripts = data.frame(geneNames = ballgown::geneNames(bg_object_filt), geneIDs = ballgown::geneIDs(bg_object_filt), dif_transcripts
 ```
-The `arrange` function can be used to sort the data frames. For example, by increasing p-values:
+The `arrange` function can be used to sort the data frames. For example, by *increasing* p-values:
 
 ```
 dif_genes = arrange(dif_genes, pval)
 ```
-To go from *descending* pval:
+To go from *decreasing* p-values:
 
 ```
 dif_transcripts = arrange(dif_transcripts, desc(pval))
 ```
 
-### Write the data to an external output file
+### Write the Data to an External Output File
 
 *The file will be written to the directory that the R session was started in*
 
