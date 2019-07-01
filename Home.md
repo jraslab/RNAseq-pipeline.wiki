@@ -1,9 +1,12 @@
 # Introduction
-Software and methods for a bioinformatics pipeline
 
-This repository follows the protocol outlined in [Nature Journal](https://www.nature.com/articles/nprot.2016.095) with additional preprocessing and analysis steps
+This repository follows the protocol outlined in [Nature Journal](https://www.nature.com/articles/nprot.2016.095) with additional preprocessing and analysis steps. The ultimate goal of this pipeline is to process raw RNAseq data and compute differential expression analysis between experimental conditions.
 
-### Quality Control
+Within this repository, you will find software and methods for completing the above task.
+
+## Overview of Steps
+
+### Pre-alignment Steps
 
 * Demultiplex Sequencing data to group by sample
 * Perform quality control check on raw RNA read data
@@ -42,5 +45,6 @@ This repository follows the protocol outlined in [Nature Journal](https://www.na
 		- dplyr
 		- ggpubr
 		- corrplot
+		- PerformanceAnalytics
 
 		
