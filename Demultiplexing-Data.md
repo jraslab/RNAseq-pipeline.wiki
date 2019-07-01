@@ -17,7 +17,7 @@ python3 Demultiplex.py -D /path/to/data/directory/ -S /path/to/sample_key_file.t
 
 **Option Descriptions**
 
-* `-D </path/to/data/directory/`
+* `-D </path/to/data/directory/` : Specifies the directory where the input files are stored
 * `-S </path/to/saple_key_file.txt>` : File holds information about the barcode for each sample
 * `-L input_file_labels` : String of `r` and `b` characters labeling input files as either read or barcode files. Should be in the same order as input files. Example: br
 * `-I list_of_input_files` : List of qseq files with the prefix and suffix separated by a `^` character. Example: s_1_1_^.qseq.txt s_1_2_^.qseq.txt. The ^ replaces the file number, considering all files with the specified prefixes and suffixes. This is similar to the use of `*` in bash.
