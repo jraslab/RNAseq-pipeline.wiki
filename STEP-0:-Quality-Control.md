@@ -47,3 +47,7 @@ multiqc /path/to/directory1/ /path/to/directory2/
 **Option that is particularly useful**
 
 * `-x/--ignore <string>` : Specifies the string used to match to files, paths, and directories to ignore. This can be specified multiple times.
+
+## Correlation Test Between Sample Replicates
+
+Refer to [this section](https://github.com/jraslab/RNAseq-pipeline/wiki/STEP-5:-Visualization-of-Data#visualizing-correlation-matrix-between-sample-replicates) for a tutorial on how to check the variation between sample replicates.
