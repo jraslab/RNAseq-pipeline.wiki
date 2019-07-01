@@ -36,7 +36,7 @@ Below are tutorials on certain data visualations we have found to be the most he
 Before visualizing the correlation matrix, we will need to create the matrix first. For example, we will be using the data given by the function `gexpr()` from the Ballgown package.
 
 1. Create a Ballgown object containing all sample replicates for a given experimental condition
-2. 
+
 
 ##### Using corrplot
 
