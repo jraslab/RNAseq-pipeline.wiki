@@ -89,7 +89,7 @@ The Ballgown package takes three parameters to read in expression data with the 
 
 1. `dataDir`
 	- The parent directory where the data is stored
-	- In this case, `dataDir = ballgownObject02`
+	- In this case, `dataDir = ballgownObject01`
 	- `dataDir` can be specified as a full path to the directory, in case the R session was started in a directory not containing `dataDir`
 2. `samplePattern`
 	- A pattern that is present in the sample names used to specify which subfolders are to be included in the ballgown object
