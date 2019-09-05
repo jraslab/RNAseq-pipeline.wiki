@@ -33,7 +33,7 @@ When specifying the output directory, it is important to set up the directories 
 - Each sample needs a directory within the `dataDir` directory. This will hold the five output tables from StringTie.
 - The sample directory names should have a differentiating string of characters that will be used for the `samplePattern` variable in Ballgown later on. 
 
-Example 01: `dataDir = ballgownObject02/` `samplePattern = epi`
+Example 01: `dataDir = ballgownObject01/` `samplePattern = epi`
 	
 ```
 ballgownObject01/
@@ -46,7 +46,7 @@ ballgownObject01/
 	epiwt02/
 		...
 ```
-Example 02 : `dataDir = ballgownObject01/` and `samplePattern = sample`
+Example 02 : `dataDir = ballgownObject02/` and `samplePattern = sample`
 ```
 ballgownObject02/
 	sample1/
