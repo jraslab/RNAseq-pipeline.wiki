@@ -117,7 +117,7 @@ bg_object_filt = exprfilter(bg_object, cutoff=0)
 Run the following command to find genes that are differentially expressed between certain variables.
 
 ```
-dif_genes = stattest(bg_object_filt, feature = "gene", covariate = "genotype", getFC = TRUE, meas = "FPKM"
+dif_genes = stattest(bg_object_filt, feature = "gene", covariate = "genotype", getFC = TRUE, meas = "FPKM")
 ```
 Here, `covariate` is the variable that is different between the samples. Genes would be differentially expressed due to this variable
 
